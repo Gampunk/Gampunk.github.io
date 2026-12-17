@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meet Rao portfolio</title>
+<meta name="description" content="Meet Rao: AI developer, trading systems specialist and entrepreneur from Gujarat, India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#0b0b0c,#eef0f2);--soft:light-dark(#55585e,#a3a7ae);--panel:light-dark(#ffffff,#1d1f22);--line:light-dark(#cfd1d5,#2c2f34);--acc:#ff4f00;--deep:#0b0b0c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:12px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:700;font-size:18px;margin-right:auto}
+nav b i{color:var(--acc);font-style:normal}
+nav a{text-decoration:none;padding:10px 8px;color:var(--soft);font-weight:500}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:700;letter-spacing:-.01em}
+h1{font-size:clamp(40px,6vw,64px)}
+h2{font-size:clamp(32px,4vw,46px);margin-bottom:12px}
+h3{font-size:21px}
+p{margin:0 0 14px;max-width:62ch}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--soft)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1 span{display:block;color:var(--soft);font-weight:500;font-size:.5em;margin-top:14px;line-height:1.2}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font:500 16px Geist,system-ui,sans-serif;text-decoration:none;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#0b0b0c}
+.btn:hover{filter:brightness(1.05)}
+.art{background:var(--deep);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.dark{background:var(--deep);color:#eef0f2;--ink:#eef0f2;--bg:#0b0b0c;--soft:#a3a7ae;--line:#2c2f34;--panel:#17181b}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;align-self:start}
+.facts div{background:var(--panel);padding:18px}
+.facts small{display:block;color:var(--soft);font-size:14px}
+.facts strong{font-size:20px;font-weight:500}
+.todo{color:var(--acc);font-weight:500}
+.note{font-size:14px;color:var(--soft);margin-top:10px}
+.domain{margin-top:44px}
+.domain header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:18px}
+.domain header span{color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.card p{margin:0;color:var(--soft)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none}
+.stack li{font:500 13px "Geist Mono",ui-monospace,monospace;background:color-mix(in srgb,var(--ink) 9%,transparent);color:var(--ink);border-radius:6px;padding:4px 8px}
+.status{font-size:14px;font-weight:500;color:var(--acc)}
+.card.empty{border-style:dashed;background:transparent;justify-content:center;min-height:180px}
+.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:auto;font-weight:500}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-top:24px}
+.skills h3{font-size:18px;margin-bottom:12px;color:var(--acc)}
+.skills ul{list-style:none;padding:0;margin:0}
+.skills li{padding:10px 0;border-bottom:1px solid var(--line);font-size:17px}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.clist{list-style:none;padding:0;margin:18px 0 0}
+.clist li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+.clist small{color:var(--soft);font-size:15px}
+.share{background:#fff;color:#0b0b0c;border-radius:18px;padding:24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}
+@media(max-width:520px){.share{grid-template-columns:minmax(0,1fr);justify-items:start}}
+.share img{width:180px;height:180px;image-rendering:pixelated;border-radius:6px}
+.share p{color:#55585e;margin-bottom:12px}
+.share code{font:500 14px "Geist Mono",ui-monospace,monospace;overflow-wrap:anywhere;display:block;margin-bottom:14px}
+.share .btn{border-color:#0b0b0c;color:#0b0b0c}
+.share .btn.pri{color:#0b0b0c}
+.xp{list-style:none;padding:0;margin:24px 0 0}
+.xp>li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 24px;padding:20px 0;border-top:1px solid var(--line)}
+@media(max-width:600px){.xp>li{grid-template-columns:minmax(0,1fr)}}
+.xp time{color:var(--acc);font-weight:500}
+.xp h3{font-size:19px}
+.xp em{color:var(--soft);font-style:normal;display:block;margin:2px 0 8px}
+.xp ul,.card ul.pts{margin:0;padding-left:18px;color:var(--soft)}
+.hob{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px}
+.hob li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.hob b{display:block;font-size:19px}
+.hob span{color:var(--soft);font-size:15px}
+.ref{margin-top:10px;font-size:15px}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory}
+.gal>*{flex:0 0 100%;scroll-snap-align:start;border-radius:10px;width:100%;height:auto;object-fit:contain;background:var(--bg)}
+.gal>figure{margin:0;background:none}
+.gal figure img{width:100%;height:auto;border-radius:10px;display:block}
+.gal figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.gnote{margin:-4px 0 0;font-size:14px;color:var(--soft)}
+.gal>video{aspect-ratio:16/9}
+.gal>.tall{flex:0 0 auto;width:auto;height:min(64vh,460px);aspect-ratio:auto;object-fit:contain;background:none}
+.media{aspect-ratio:16/9;border:1px dashed var(--line);border-radius:10px;display:grid;place-items:center;color:var(--soft);font-size:14px;text-align:center;padding:12px}
+.short{display:none}
+.scroll{overflow-x:auto;scrollbar-width:none}
+nav .links{display:flex;gap:4px;flex-wrap:wrap}
+.jump{display:flex;gap:8px;margin-top:20px;padding-bottom:4px}
+.jump a{flex:none;text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:10px 16px;font-weight:500;font-size:15px}
+.jump a:hover{border-color:var(--acc)}
+@media(max-width:700px){
+ .full{display:none}.short{display:inline}
+ nav .wrap{flex-wrap:nowrap;padding:0 0 0 16px;gap:4px}
+ nav b{font-size:17px;flex:none;margin-right:4px}
+ nav .links{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:24px}
+ nav .links::-webkit-scrollbar{display:none}
+ nav a{flex:none;padding:16px 10px;font-size:15px}
+ html{scroll-padding-top:60px}
+ h1{font-size:clamp(34px,10vw,44px)}
+ h2{font-size:clamp(28px,8vw,36px)}
+ .hero h1 span{font-size:18px}
+ .btns{display:grid;grid-template-columns:1fr 1fr;width:100%}
+ .btns .btn{justify-content:center}
+ .btns .btn.pri{grid-column:1/-1}
+ .tags{margin:16px 0 20px}.tags li{font-size:13px;padding:5px 12px}
+ .facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .facts div{padding:14px}.facts strong{font-size:16px;line-height:1.3;display:block}
+ .card{padding:18px;border-radius:14px}
+ .domain{margin-top:32px}
+ .xp>li{padding:16px 0}
+ .clist li{font-size:16px}
+ .share{padding:18px}
+ .share img{width:150px;height:150px}
+ .share .btns{grid-template-columns:1fr}
+ .hob{grid-template-columns:1fr 1fr}
+ .skills{gap:22px}
+ .skills ul{display:flex;flex-wrap:wrap;gap:8px}
+ .skills li{border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:15px}
+ .media{aspect-ratio:auto;min-height:88px}
+}
+footer{font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Meet Rao<i>.</i></b><div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#hobbies">Hobbies</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Meet Rao<span>Entrepreneur, AI developer and trading systems specialist from Gujarat, India.</span></h1>
+    <ul class="tags"><li>Algorithmic trading</li><li>Python and AI</li><li>MetaTrader 5</li><li>Data dashboards</li><li>Business leadership</li></ul>
+    <div class="btns"><a class="btn pri" href="#work">See my work</a><a class="btn" href="cv.html" target="_blank" rel="noopener">View CV</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="art" aria-label="Illustration of a trading terminal with a price chart and an Expert Advisor code window">
+    <svg viewBox="0 0 640 420" role="img" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1d21"/><stop offset="1" stop-color="#0b0b0c"/></linearGradient>
+        <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4f00" stop-opacity=".35"/><stop offset="1" stop-color="#ff4f00" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect width="640" height="420" fill="url(#sky)"/>
+      <g stroke="#26282d" stroke-width="1">
+        <line x1="40" y1="80" x2="600" y2="80"/><line x1="40" y1="140" x2="600" y2="140"/><line x1="40" y1="200" x2="600" y2="200"/><line x1="40" y1="260" x2="600" y2="260"/><line x1="40" y1="320" x2="600" y2="320"/>
+      </g>
+      <g font-family="Geist Mono, monospace" font-size="12" fill="#6b6f76">
+        <text x="40" y="44">XAUUSD · H1</text><text x="520" y="44" fill="#ff4f00">LIVE ●</text>
+      </g>
+      <path d="M40 280 C90 270 110 230 150 236 S210 290 250 250 S320 170 360 182 S430 230 470 160 S540 110 600 96" fill="none" stroke="#ff4f00" stroke-width="3"/>
+      <path d="M40 280 C90 270 110 230 150 236 S210 290 250 250 S320 170 360 182 S430 230 470 160 S540 110 600 96 L600 340 L40 340Z" fill="url(#fill)"/>
+      <g id="candles"></g>
+      <circle cx="600" cy="96" r="7" fill="#ff4f00"/><circle cx="600" cy="96" r="14" fill="none" stroke="#ff4f00" stroke-opacity=".4" stroke-width="2"/>
+      <g transform="translate(330 248)">
+        <rect width="280" height="146" rx="12" fill="#e9eaec"/>
+        <rect width="280" height="30" rx="12" fill="#d3d5d9"/><rect y="18" width="280" height="12" fill="#d3d5d9"/>
+        <circle cx="18" cy="15" r="5" fill="#ff4f00"/><circle cx="34" cy="15" r="5" fill="#9a9da3"/><circle cx="50" cy="15" r="5" fill="#9a9da3"/>
+        <text x="70" y="20" font-family="Geist Mono, monospace" font-size="11" fill="#55585e">trend_ea.py</text>
+        <g font-family="Geist Mono, monospace" font-size="12" fill="#0b0b0c">
+          <text x="16" y="56"><tspan fill="#ff4f00">def</tspan> signal(bars):</text>
+          <text x="32" y="78">fast = ema(bars, 12)</text>
+          <text x="32" y="100">slow = ema(bars, 48)</text>
+          <text x="32" y="122"><tspan fill="#ff4f00">return</tspan> fast &gt; slow</text>
+        </g>
+      </g>
+      <g transform="translate(40 352)" font-family="Geist, sans-serif" font-size="13" fill="#a3a7ae">
+        <text y="20">Python and AI</text><text x="112" y="20" fill="#ff4f00">→</text><text x="132" y="20">MetaTrader 5</text>
+      </g>
+    </svg>
+  </div>
+</div></header>
+
+<section id="about" class="band dark about"><div class="wrap">
+  <div>
+    <h2>About</h2>
+    <p class="lead">I build AI-driven trading systems and market data tools, backed by more than six years in sales, marketing and running businesses.</p>
+    <p>I'm a self-taught Python developer focused on algorithmic trading and data analytics. I design Expert Advisors for MetaTrader 5, build dashboards that turn market data into decisions, and test strategies across forex, commodities and precious metals. Before code, I founded an e-commerce venture, ran operations for a gems and crystal manufacturer, and led B2B sales, so I build tools with the business in mind.</p>
+  </div>
+  <div class="facts">
+    <div><small>Based in</small><strong>Gujarat, India</strong></div>
+    <div><small>Experience</small><strong>6+ years</strong></div>
+    <div><small>Now</small><strong>AI Developer, The Finance Engine</strong></div>
+    <div><small>Open to</small><strong>Freelance, full-time, part-time</strong></div>
+    <div><small>Work setup</small><strong>Remote preferred, office welcome</strong></div>
+    <div><small>Domains</small><strong>Trading, analytics, business apps</strong></div>
+  </div>
+</div></section>
+
+<section id="experience" class="band"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">From industrial sales floors to trading desks.</p>
+  <ol class="xp" id="xp"></ol>
+</div></section>
+
+<section id="work" class="band dark"><div class="wrap">
+  <h2>Work by domain</h2>
+  <p class="lead">Projects grouped by the field they belong to.</p>
+  <div class="jump scroll" id="jump"></div>
+  <div id="domains"></div>
+  <p class="note">Screenshots and demo videos are being added.</p>
+</div></section>
+
+<section id="skills" class="band"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills" id="skl"></div>
+</div></section>
+
+<section id="hobbies" class="band dark"><div class="wrap">
+  <h2>Away from the screen</h2>
+  <p class="lead">What keeps me sharp when markets are closed.</p>
+  <ul class="hob" id="hob"></ul>
+</div></section>
+
+<section id="contact" class="band contact"><div class="wrap">
+  <div>
+    <h2>Contact</h2>
+    <p class="lead">Available for freelance projects and full-time or part-time roles in trading technology, AI and data. I prefer remote work and am happy to work from an office too.</p>
+    <ul class="clist">
+      <li><span>Email</span><a href="mailto:meetrao97@gmail.com">meetrao97@gmail.com</a></li>
+      <li><span>LinkedIn</span><small class="todo">To add</small></li>
+      <li><span>GitHub</span><a href="https://github.com/Gampunk">github.com/Gampunk</a></li>
+      <li><span>CV</span><a href="cv.html" target="_blank" rel="noopener">View or save as PDF</a></li>
+    </ul>
+  </div>
+  <div class="share" id="share">
+    <img src="qr.png" alt="QR code that opens this portfolio" width="180" height="180">
+    <div>
+      <h3>Scan or share</h3>
+      <p>Point a phone camera at the code to open this page.</p>
+      <code id="url">https://gampunk.github.io/</code>
+      <div class="btns"><button class="btn pri" id="copy" type="button">Copy link</button><a class="btn" href="qr.png" target="_blank" rel="noopener">Open QR image</a></div>
+    </div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap"><span>© 2026 Meet Rao</span><a href="#about">Back to top</a></div></footer>
+
+<script>
+{
+const xp=[
+  {y:'2025 to now',r:'AI Developer and Systems Analyst',c:'The Finance Engine, Surat',ref:'Sagar Barot, Director',b:['Building data analytics dashboards and automated trading systems for market analysis','Building Expert Advisors for currency and commodity trading with Python and AI','Real-time market data processing for faster trading decisions']},
+  {y:'Nov 2024 to 2025',r:'Python Developer and Trading Systems Specialist',c:'AlgoSutraa.com',ref:'Jaydeepbhai, Director',b:['Designed and built Expert Advisors for automated trading platforms','Python dashboards for market data visualisation and trend analysis','Worked with quant analysts to tune strategies and system performance']},
+  {y:'2022 to 2024',r:'Management Executive and Sales Specialist',c:'Shubh Agate, Cambay, Gujarat',ref:'Milan Patel, Proprietor',b:['Ran operations for a gems and crystal manufacturer with ₹2+ Cr annual revenue','Led sales at international exhibitions, growing B2B partnerships by 25%','Inventory systems that cut operating costs by 15%','Supervised teams of 15+ across production and sales']},
+  {y:'2021',r:'Founder and CEO',c:'Krystal Palace',ref:'Self-run venture (Meet Rao, Proprietor)',b:['Founded an e-commerce startup for premium crystals and gemstones','Ran sourcing, vendors, inventory, digital marketing and customer service']},
+  {y:'2020 to 2021',r:'Marketing Executive',c:'Shree Corporation',ref:'Dharmistha Chaturvedi, Proprietor, and Vivek Chaturvedi, CEO',b:['Marketing strategy, market research and competitor analysis for industrial products']},
+  {y:'2018 to 2020',r:'Sales Executive and Telemarketer',c:'Arya Corporation, Ahmedabad',ref:'Niraj Vyas, Partner Director',b:['₹50+ lakhs in sales through telemarketing campaigns','100+ industrial clients with 90% retention']}
+];
+const domains=[
+  {name:'Trading systems and AI',sub:'Expert Advisors, automation and market data pipelines',items:[
+    {t:'Automated Expert Advisor Auditor',st:'In development',p:['Validates Expert Advisor behaviour and input parameters','AI-driven test protocols for reliability and performance'],s:['Python','AI testing','MetaTrader 5']},
+    {t:'Multi-strategy trading systems suite',st:'Built',p:['Trend-following Expert Advisors for MetaTrader 5 with 70%+ accuracy','Martingale and grid mean-reversion systems','FXCalc, a lot size calculator for grid strategies'],s:['MetaTrader 5','Python','Grid and trend strategies']},
+    {t:'Currency and commodity trading AI',st:'Built',p:['Expert Advisors driven by Python and machine learning','Pattern recognition in market data','Risk management built into the automation'],s:['Python','Machine learning','Risk management']},
+    {t:'PulseFeed',st:'Built',p:['Captures live XAUUSD tick data straight from MetaTrader 5','Crash-safe SQLite hot store that keeps recording through restarts','Seals each session into immutable Parquet archives with SHA-256 manifests','Live dashboard to monitor the feed, feeding research, ML and backtesting'],s:['Python','MetaTrader 5','SQLite','Parquet','Streamlit']}
+  ]},
+  {name:'Market analytics',sub:'Dashboards and research tools for traders',items:[
+    {t:'MarketPulse',st:'Live, growing',p:['Browser-based market dashboard for crypto and forex','Candlestick and line charts, watchlists and market overview panels','Dark-first, responsive design, deployed on Vercel'],s:['React','TypeScript','TradingView charts','Supabase'],shots:1},
+    {t:'Fast and slow MA crossover analytics',st:'Built',p:['Upload price history and study fast and slow moving average crossovers','Cleans raw broker data before analysis','Dashboard view of crossover results for quant research'],s:['Python','React'],shots:1},
+    {t:'Price and MA crossover instance analytics',st:'Built',p:['Compares historical prices from any broker against MAs of different types','Finds every crossover instance and scores continuation versus reversal probability','Multi-timeframe analysis, distribution charts, batch comparison and Excel export'],s:['Python','Next.js','TypeScript'],shots:1}
+  ]},
+  {name:'Business software',sub:'Systems that run real companies',items:[
+    {t:'Diamond Business Suite',st:'Built',p:['Runs a diamond business end to end: purchase, assorting, planning, production, inventory, sales, exports, billing, expenses and P&L','Every carat and rupee is traced through each production stage, with yield, loss and cost per carat worked out automatically','Logins and roles for owner, purchaser, assorter, planner, production, sales and accounts, a full audit log and AI business insights'],s:['Python','Web app','Role-based access','AI insights'],media:[{src:'dbs-01.webp',l:'Dashboard: live stock by stage and what needs attention'},{src:'dbs-02.webp',l:'AI business intelligence: alerts and plain-English summaries'},{src:'dbs-03.webp',l:'Search and trace any parcel, lot, invoice or customer'},{src:'dbs-04.webp',l:'1. Purchase: rough parcels with landed cost'},{src:'dbs-05.webp',l:'1. Purchase summary: supplier balances and pending bills'},{src:'dbs-06.webp',l:'2. Assorter: split rough into usable and non-usable'},{src:'dbs-07.webp',l:'3. Planner: turn usable rough into production packets'},{src:'dbs-08.webp',l:'4. Production jobs: planned, issued, returned and finished'},{src:'dbs-09.webp',l:'Stage ledger: every production stage with weights and loss'},{src:'dbs-10.webp',l:'5. Production output: polished lots with cost per carat'},{src:'dbs-11.webp',l:'6. Inventory: all stock by stage at cost'},{src:'dbs-12.webp',l:'7. Sales: domestic and export invoices with margin'},{src:'dbs-13.webp',l:'Exports: shipping bills and realisation'},{src:'dbs-14.webp',l:'Billing and invoices: receivables, payables and ageing'},{src:'dbs-15.webp',l:'Finance and profitability: realised profit and cash position'},{src:'dbs-16.webp',l:'Profit and loss by month'},{src:'dbs-17.webp',l:'Expenses'},{src:'dbs-18.webp',l:'Users and roles'},{src:'dbs-19.webp',l:'What each role can see and edit'},{src:'dbs-20.webp',l:'AI configuration'},{src:'dbs-21.webp',l:'System and version'}]},
+    {t:'Krystal Palace online store',st:'In development',p:['E-commerce platform for the crystals and gemstones brand I founded in 2021','Custom catalogue for stones, labels and suppliers, with a content system and an AI service'],s:['Medusa','Next.js','Payload CMS','TypeScript'],shots:1}
+  ]},
+  {name:'Mobile apps',sub:'AI tools in your pocket',items:[
+    {t:'VaniDraft',st:'Android app',p:['Speak, upload audio or type in one language, then get a clean, translated draft in another, such as Gujarati to French','Pick the AI provider and model yourself, such as Google Gemini or OpenRouter, with your own keys stored only on the phone','Separate profiles with optional PIN encryption, a custom names and terms list for accurate transcripts, and encrypted draft history'],s:['Android','React','Gemini and OpenRouter','On-device encryption'],media:[{src:'vani-1.webp',c:'VaniDraft drafting screen with language and context options',p:1},{src:'vani-2.webp',c:'VaniDraft settings with profiles, PIN lock and names and terms',p:1},{src:'vani-3.webp',c:'VaniDraft connections for AI providers and draft history',p:1}]}
+  ]},
+  {name:'Websites',sub:'Company sites I have worked on',items:[
+    {t:'Shree Corporation website',st:'Website',p:['Website for an Ahmedabad wholesale supplier of industrial bearings from SKF, FAG, NTN, Koyo, Timken and more','Instant price requests by part number, brand and quantity, by WhatsApp or inquiry form','Product categories, downloadable company and brand catalogues, and a B2B inquiry form with GST invoice details'],s:['Web','WhatsApp integration','B2B lead capture'],media:[{src:'shree-1.webp',c:'Shree Corporation website: Home page with a quick price form'},{src:'shree-2.webp',c:'Shree Corporation website: Product range from miniature bearings to plummer blocks'},{src:'shree-3.webp',c:'Shree Corporation website: About page'},{src:'shree-4.webp',c:'Shree Corporation website: Products page with category filters'},{src:'shree-5.webp',c:'Shree Corporation website: Company and brand catalogues'},{src:'shree-6.webp',c:'Shree Corporation website: Inquiry form with GST details'},{src:'shree-7.webp',c:'Shree Corporation website: Contact page with inquiry form (contact details hidden)'}]},
+    {t:'The Finance Engine website',st:'Website',p:['Website for The Finance Engine, a trading technology company in Surat'],s:['Web'],shots:1}
+  ]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
+document.getElementById('xp').innerHTML=xp.map(e=>`<li><time>${esc(e.y)}</time><div><h3>${esc(e.r)}</h3><em>${esc(e.c)}</em><ul>${li(e.b)}</ul><p class="ref">Reference: ${e.ref?esc(e.ref):'<span class="todo">to add</span>'}</p></div></li>`).join('');
+const hob=[['Gaming','Strategy and competitive play'],['Chess','Patience, planning and pattern reading'],['Cricket','Team sport and match tactics'],['Badminton','Speed and reflexes'],['Reading','Markets, business and ideas'],['Music','Listening to reset and focus']];
+document.getElementById('hob').innerHTML=hob.map(([t,d])=>`<li><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join('');
+document.getElementById('jump').innerHTML=domains.map((g,k)=>`<a href="#d${k}">${esc(g.name)}</a>`).join('');
+document.getElementById('domains').innerHTML=domains.map((g,k)=>`<div class="domain" id="d${k}"><header><h3>${esc(g.name)}</h3><span>${esc(g.sub)}</span></header><div class="cards">${g.items.map(i=>`<article class="card"><span class="status">${esc(i.st)}</span><h3>${esc(i.t)}</h3><ul class="pts">${li(i.p)}</ul><ul class="stack">${li(i.s)}</ul>${i.media&&i.media.length?`<div class="gal">${i.media.map(m=>m.v?`<video src="${esc(m.src)}" controls muted playsinline preload="metadata"></video>`:m.l?`<figure><a href="${esc(m.src)}" target="_blank" rel="noopener"><img src="${esc(m.src)}" alt="${esc(m.l)}" loading="lazy"></a><figcaption>${esc(m.l)}</figcaption></figure>`:`<img src="${esc(m.src)}" alt="${esc(m.c||i.t)}" loading="lazy"${m.p?' class="tall"':''}>`).join('')}</div>${i.media.length>1?`<p class="gnote">${i.media.length} screenshots. Swipe or scroll sideways to see them all${i.media[0].l?', and tap one to open it full size':''}.</p>`:''}`:i.shots?'<div class="media">Screenshots and demo coming soon</div>':''}</article>`).join('')}</div></div>`).join('');
+const skills=[
+  {h:'AI and programming',l:['Python development','Algorithmic trading','Expert Advisor development','Data analytics']},
+  {h:'Trading',l:['MetaTrader 5','Trading system design','Market data analysis','Forex, commodities and metals']},
+  {h:'Development',l:['Dashboard creation','Automated systems','API integration','Advanced Excel']},
+  {h:'Business',l:['Team management','Strategic planning','B2B sales and exhibitions','Inventory and operations']},
+  {h:'Education and certificates',l:['Higher Secondary, Science, 2016','TOEFL iBT 92/120','Computer Applications certificate','UCMAS mental mathematics']}
+];
+document.getElementById('skl').innerHTML=skills.map(g=>`<div><h3>${esc(g.h)}</h3><ul>${li(g.l)}</ul></div>`).join('');
+const c=document.getElementById('candles');
+const pts=[[70,268],[110,246],[150,240],[190,262],[230,262],[270,238],[310,200],[350,184],[390,196],[430,214],[470,166],[510,138],[550,116]];
+c.innerHTML=pts.map(([x,y],i)=>{const up=i%3!==1;const h=18+(i*7)%20;return `<line x1="${x}" y1="${y-h-10}" x2="${x}" y2="${y+12}" stroke="#4a4d53" stroke-width="2"/><rect x="${x-7}" y="${y-h}" width="14" height="${h}" rx="2" fill="${up?'#e9eaec':'#4a4d53'}"/>`}).join('');
+const u=document.getElementById('url').textContent;
+document.getElementById('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(u);b.textContent='Copied'}catch{b.textContent='Select the link to copy'}setTimeout(()=>b.textContent='Copy link',2000)});
+}
+</script>
+</body>
+</html>
