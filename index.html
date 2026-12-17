@@ -84,6 +84,11 @@ p{margin:0 0 14px;max-width:62ch}
 .xp h3{font-size:19px}
 .xp em{color:var(--soft);font-style:normal;display:block;margin:2px 0 8px}
 .xp ul,.card ul.pts{margin:0;padding-left:18px;color:var(--soft)}
+#education{border-top:1px solid var(--line)}
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:16px}
+.edu>div>h3{font-size:18px;color:var(--acc);margin-top:8px}
+.edu .xp{margin-top:8px}
+@media(max-width:820px){.edu{grid-template-columns:minmax(0,1fr)}}
 .hob{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px}
 .hob li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
 .hob b{display:block;font-size:19px}
@@ -139,7 +144,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Meet Rao<i>.</i></b><div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#hobbies">Hobbies</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>Meet Rao<i>.</i></b><div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#hobbies">Hobbies</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="band hero"><div class="wrap">
   <div>
@@ -218,6 +223,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="skills" id="skl"></div>
 </div></section>
 
+<section id="education" class="band"><div class="wrap">
+  <h2>Education and certificates</h2>
+  <div class="edu">
+    <div>
+      <h3>Education</h3>
+      <ul class="xp">
+        <li><time>2016</time><div><h3>Higher Secondary Certificate, Science</h3><em>Focus on analytical and problem-solving methods</em></div></li>
+        <li><time>2016 to 2017</time><div><h3>B.Sc. Chemistry, pursued</h3><em>Left to start my first business ventures</em></div></li>
+        <li><time>Dec 2015</time><div><h3>TOEFL iBT</h3><em>Score 92 out of 120</em></div></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Certificates</h3>
+      <ul class="xp">
+        <li><time>Completed</time><div><h3>Computer Applications Certification</h3></div></li>
+        <li><time>Completed</time><div><h3>UCMAS Mental Mathematics Certification</h3></div></li>
+        <li><time>In progress</time><div><h3>Python Programming Certification</h3></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
 <section id="hobbies" class="band dark"><div class="wrap">
   <h2>Away from the screen</h2>
   <p class="lead">What keeps me sharp when markets are closed.</p>
@@ -293,8 +320,7 @@ const skills=[
   {h:'AI and programming',l:['Python development','Algorithmic trading','Expert Advisor development','Data analytics']},
   {h:'Trading',l:['MetaTrader 5','Trading system design','Market data analysis','Forex, commodities and metals']},
   {h:'Development',l:['Dashboard creation','Automated systems','API integration','Advanced Excel']},
-  {h:'Business',l:['Team management','Strategic planning','B2B sales and exhibitions','Inventory and operations']},
-  {h:'Education and certificates',l:['Higher Secondary, Science, 2016','TOEFL iBT 92/120','Computer Applications certificate','UCMAS mental mathematics']}
+  {h:'Business',l:['Team management','Strategic planning','B2B sales and exhibitions','Inventory and operations']}
 ];
 document.getElementById('skl').innerHTML=skills.map(g=>`<div><h3>${esc(g.h)}</h3><ul>${li(g.l)}</ul></div>`).join('');
 const c=document.getElementById('candles');
