@@ -24,15 +24,24 @@ dl{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:4px 16px;
 dt{font-weight:500}dd{margin:0}
 @media(max-width:560px){dl{grid-template-columns:minmax(0,1fr)}dd{margin-bottom:6px}}
 .tip{max-width:860px;margin:16px auto 0;padding:0 16px;font-size:14px;color:#55585e}
-@media print{body{background:#fff}main{margin:0;padding:0;border-radius:0}.tip{display:none}}
+.top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+.qr{margin:0;text-align:center;flex:none}
+.qr img{width:112px;height:112px;display:block;margin:0 auto}
+.qr figcaption{font-size:12px;color:#55585e;max-width:112px;margin-top:4px}
+.visit{margin:14px 0 0;padding:10px 14px;background:#fff3ec;border-left:3px solid #ff4f00;border-radius:6px;font-size:14px}
+.visit a{color:#0b0b0c;font-weight:500}
+@media print{.visit{background:#fff;border:1px solid #ff4f00}body{background:#fff}main{margin:0;padding:0;border-radius:0}.tip{display:none}}
 </style>
 </head>
 <body>
 <p class="tip">To save a PDF copy, use your browser's Print and choose Save as PDF.</p>
 <main>
-<h1>Meet Bhavin Rao</h1>
+<header class="top"><div><h1>Meet Bhavin Rao</h1>
 <p class="sub">Entrepreneur · AI Developer · Trading Systems Specialist</p>
-<p class="meta"><a href="mailto:meetrao97@gmail.com">meetrao97@gmail.com</a> · Gujarat, India</p>
+<p class="meta"><a href="mailto:meetrao97@gmail.com">meetrao97@gmail.com</a> · Gujarat, India</p></div>
+<figure class="qr"><img src="qr.png" alt="QR code for gampunk.github.io" width="112" height="112"><figcaption>Scan to view my portfolio</figcaption></figure>
+</header>
+<p class="visit">See my projects, screenshots and demos at <a href="https://gampunk.github.io/">gampunk.github.io</a>. Reading a PDF? Click the link. Holding a printed copy? Scan the QR code with your phone camera.</p>
 
 <h2>Professional summary</h2>
 <p>Dynamic entrepreneur and AI-based developer with 6+ years of progressive experience spanning industrial marketing, business management, and financial technology development. Self-taught Python developer specializing in algorithmic trading systems and data analytics solutions. Proven track record of founding successful ventures, managing cross-functional teams, and delivering innovative AI-powered trading tools. Combines strong business acumen with technical expertise to develop scalable solutions for financial markets and data analysis.</p>
